@@ -1,21 +1,21 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/shadow-banner.png">
-    <img src="assets/shadow-banner-light.png" alt="SHADOW — Full-Stack & Mobile Developer">
+    <img src="assets/shadow-banner-light.png" alt="SHADOW — IT Specialist & Software Developer">
   </picture>
 </div>
 
-### Next.js · Flutter · Java
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=35D5FF&center=true&vCenter=true&width=700&lines=IT+Specialist;Software+Developer;Application+Developer;Backend+Developer;Database+Enthusiast;Technology+Explorer" alt="Typing animation">
+</div>
+
+## IT Specialist | Software Developer
+
+### Flutter · Dart · Java · PHP · Laravel · MySQL · HTML · CSS · JavaScript
+
+Hello! I'm Abdulrahman — an IT enthusiast and software developer passionate about building modern applications, designing systems, and exploring new technologies. I build real systems used by real students.
 
 أهلاً وسهلاً — أنا طالب تقنية معلومات، أبني أنظمة وتطبيقات عملية، وتخصصي الذي أركّز عليه هو **Next.js** للويب، و**Flutter** لتطبيقات الجوال، و**Java** لأنظمة الباك إند — وأنظمتي مبنية لطلاب حقيقيين، مع تسجيل دخول وموافقات وإشعارات وتخزين ملفات.
-
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
-[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
-[![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com)
-[![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com)
-[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com)
 
 ## 👋 About Me
 
@@ -24,6 +24,28 @@
 - 🎵 مطوّر **SoundBlast** — موقع وتطبيق موسيقى بتشغيل دون اتصال وفي الخلفية
 - 🏛️ أبني **OUDDA** — نظام إدارة الأصول برموز QR (Java + Laravel)
 - 📚 أبني أنظمة تعمل في العالم الحقيقي، لا مشاريع تجريبية
+
+## 🛠️ Tech Stack
+
+**Programming Languages:**
+
+![Languages](https://skillicons.dev/icons?i=java,dart,php,js,ts)
+
+**Frameworks:**
+
+![Frameworks](https://skillicons.dev/icons?i=flutter,laravel,spring,nextjs)
+
+**Frontend:**
+
+![Frontend](https://skillicons.dev/icons?i=html,css)
+
+**Databases:**
+
+![Databases](https://skillicons.dev/icons?i=mysql,postgres,supabase,firebase)
+
+**Tools:**
+
+![Tools](https://skillicons.dev/icons?i=git,vscode,androidstudio,idea)
 
 ## 🚀 Featured Projects
 
@@ -49,11 +71,16 @@
 | [SoundBlast App](https://github.com/abdulrhmanalwasabi342-spec/soundblast-app) | تطبيق موسيقى مفتوح المصدر — تشغيل دون اتصال وفي الخلفية | Flutter · Dart |
 | [OUDDA](https://github.com/B0MFY7/OUDDA) | نظام إدارة الأصول برموز QR | Java · Spring Boot |
 
-## 🛠️ Tech Stack
+## 📊 GitHub Stats
 
-- التخصص: `Next.js` · `Flutter` · `Java`
-- الخلفية وقواعد البيانات: `TypeScript` · `PostgreSQL` · `MySQL` · `Supabase` · `Firebase`
-- اللغات والأدوات: `Dart` · `TypeScript` · `Java` · `HTML` · `Git` · `GitHub`
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdulrhmanalwasabi342-spec&background=071426&border=0B1F3A&stroke=168BFF&ring=35D5FF&fire=35D5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=35D5FF&sideLabels=AAB8CA&dates=AAB8CA" alt="GitHub streak stats">
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abdulrhmanalwasabi342-spec&theme=github_dark" alt="GitHub profile stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdulrhmanalwasabi342-spec&theme=github_dark" alt="Top languages by repository">
+</div>
 
 ## 🌱 Currently Building
 
@@ -69,4 +96,11 @@
 - واجهات ويب سريعة بـ Next.js
 - أدوات عملية تحل مشاكل حقيقية
 
-<p align="center"><b>Thanks for visiting my profile — more projects are on the way ✨</b></p>
+## 📫 Contact
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdulrhmanalwasabi342@gmail.com)
+
+---
+
+<p align="center"><b>Building the Future Through Code.</b></p>
+<p align="center">Designed &amp; Developed by Abdulrahman</p>
