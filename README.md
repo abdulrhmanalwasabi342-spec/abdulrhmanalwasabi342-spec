@@ -6,6 +6,14 @@
 </div>
 
 <div align="center">
+  <img src="assets/cyber-divider.gif" alt="Cyber divider" width="100%">
+</div>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=abdulrhmanalwasabi342-spec&label=Profile%20views&color=168BFF&style=flat" alt="Profile views">
+</div>
+
+<div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=35D5FF&center=true&vCenter=true&width=700&lines=IT+Specialist;Software+Developer;Application+Developer;Backend+Developer;Database+Enthusiast;Technology+Explorer" alt="Typing animation">
 </div>
 
@@ -16,6 +24,17 @@
 Hello! I'm Abdulrahman — an IT enthusiast and software developer passionate about building modern applications, designing systems, and exploring new technologies. I build real systems used by real students.
 
 أهلاً وسهلاً — أنا طالب تقنية معلومات، أبني أنظمة وتطبيقات عملية، وتخصصي الذي أركّز عليه هو **Next.js** للويب، و**Flutter** لتطبيقات الجوال، و**Java** لأنظمة الباك إند — وأنظمتي مبنية لطلاب حقيقيين، مع تسجيل دخول وموافقات وإشعارات وتخزين ملفات.
+
+```typescript
+const abdulrahman = {
+  role: "IT Specialist & Software Developer",
+  university: "Al-Nasser University — IT, Level 3",
+  focus: ["Next.js", "Flutter", "Java"],
+  building: ["UniAxis", "SoundBlast", "OUDDA"],
+  aiWorkflow: ["ChatGPT", "Muse"],
+  motto: "Building the Future Through Code."
+};
+```
 
 ## 👋 About Me
 
@@ -46,6 +65,10 @@ Hello! I'm Abdulrahman — an IT enthusiast and software developer passionate ab
 **Tools:**
 
 ![Tools](https://skillicons.dev/icons?i=git,vscode,androidstudio,idea)
+
+## 🤖 AI in My Workflow
+
+أبني بمساعدة الذكاء الاصطناعي — أستخدم **ChatGPT** و**Muse** في التصميم والبرمجة والمراجعة، وأستكشف كيف يسرّع الذكاء الاصطناعي بناء الأنظمة.
 
 ## 🚀 Featured Projects
 
@@ -80,6 +103,13 @@ Hello! I'm Abdulrahman — an IT enthusiast and software developer passionate ab
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abdulrhmanalwasabi342-spec&theme=github_dark" alt="GitHub profile stats">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdulrhmanalwasabi342-spec&theme=github_dark" alt="Top languages by repository">
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdulrhmanalwasabi342-spec/abdulrhmanalwasabi342-spec/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/abdulrhmanalwasabi342-spec/abdulrhmanalwasabi342-spec/output/github-contribution-grid-snake.svg" alt="Contribution snake animation">
+  </picture>
 </div>
 
 ## 🌱 Currently Building
