@@ -36,6 +36,10 @@ const abdulrahman = {
 };
 ```
 
+<div align="center">
+  <img src="assets/terminal-typing.gif" alt="Terminal typing animation" width="100%">
+</div>
+
 ## 👋 About Me
 
 - 🎓 طالب تقنية معلومات، المستوى الثالث — جامعة الناصر، صنعاء
@@ -52,7 +56,7 @@ const abdulrahman = {
 
 **Frameworks:**
 
-![Frameworks](https://skillicons.dev/icons?i=flutter,laravel,spring,nextjs)
+![Frameworks](https://skillicons.dev/icons?i=flutter,laravel,spring,nextjs,nodejs)
 
 **Frontend:**
 
@@ -112,12 +116,28 @@ const abdulrahman = {
   </picture>
 </div>
 
+<div align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph">
+</div>
+
+<div align="center">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=dark" alt="Developer quote">
+</div>
+
 ## 🌱 Currently Building
 
 - تطبيقات Flutter يستخدمها طلاب حقيقيون
 - أنظمة UniAxis — تحسينات مستمرة على الموقع والتطبيق
 - نسخة OUDDA على MySQL وتشغيلها محلياً
 - سير عمل مشاركة الملفات والتخزين السحابي
+
+## 🔭 Now
+
+- أجمع ملاحظات النسخة القادمة من UniAxis (1.1.76)
+- أشغّل OUDDA على MySQL محلياً
+- الفصل الأخير في هندسة تقنية المعلومات
+
+💬 **Ask me about:** UniAxis · Flutter · Next.js · Java · أنظمة الجامعات
 
 ## 🎯 What I Build
 
@@ -129,6 +149,8 @@ const abdulrahman = {
 ## 📫 Contact
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdulrhmanalwasabi342@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=168BFF&height=120&section=footer" alt="Wave footer" width="100%">
 
 ---
 
