@@ -14,7 +14,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=35D5FF&center=true&vCenter=true&width=700&lines=IT+Specialist;Software+Developer;Application+Developer;Backend+Developer;Database+Enthusiast;Technology+Explorer" alt="Typing animation">
+  <img src="assets/typing-effect.gif" alt="Typing animation" width="700">
 </div>
 
 ## IT Specialist | Software Developer
