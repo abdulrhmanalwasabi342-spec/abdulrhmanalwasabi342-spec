@@ -1,11 +1,9 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/shadow-logo-white.png">
-    <img src="assets/shadow-logo-black.png" alt="SHADOW" width="320">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/shadow-banner.png">
+    <img src="assets/shadow-banner-light.png" alt="SHADOW — Full-Stack & Mobile Developer">
   </picture>
 </div>
-
-## Full-Stack & Mobile Developer
 
 ### Next.js · Flutter · Java
 
